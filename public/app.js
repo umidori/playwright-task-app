@@ -120,7 +120,8 @@ function renderTasks() {
 
   const completedCount = tasks.filter((task) => task.completed).length;
 
-  taskCount.textContent = `全${tasks.length}件・完了${completedCount}件`;
+  //taskCount.textContent = `全${tasks.length}件・完了${completedCount}件`;
+  taskCount.textContent = `${tasks.length} tasks`;
 }
 
 function showError(message) {
